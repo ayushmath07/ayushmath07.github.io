@@ -7,7 +7,7 @@
 <meta name="description" content="Ayushman Math builds NLP and semantic-retrieval systems in Python and secured REST backends in Java. Ask this page a question and it ranks passages from the resume by cosine similarity.">
 <meta name="author" content="Ayushman Math">
 <meta property="og:title" content="Ayushman Math — semantic retrieval and backend engineering">
-<meta property="og:description" content="A resume you can query. 27 passages indexed with TF-IDF and cosine similarity, ranked in the browser.">
+<meta property="og:description" content="A résumé you can query. Search Ayushman’s projects and experience with TF-IDF and cosine similarity in the browser.">
 <meta property="og:type" content="profile">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316211C'/%3E%3Crect x='7' y='7' width='4' height='18' fill='%238FA6FF'/%3E%3Crect x='14' y='12' width='4' height='13' fill='%23F1F3F0'/%3E%3Crect x='21' y='17' width='4' height='8' fill='%23F1F3F0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
@@ -21,7 +21,7 @@
 		<label class="vh" for="q2">Search the resume</label>
 		<input class="bar__input" id="q2" type="search" placeholder="Search the resume" autocomplete="off" spellcheck="false">
 	</form>
-	<p class="bar__count" id="barCount">27 passages</p>
+	<p class="bar__count" id="barCount">30 passages</p>
 </header>
 
 <main>
@@ -35,6 +35,8 @@
 				<li>CGPA 9.33 of 10</li>
 			</ul>
 			<ul class="links">
+				<li><a href="/portfolio/"><strong>Interactive portfolio ↗</strong></a></li>
+				<li><a href="/portfolio/assets/Ayushman-Math-Resume.pdf">Résumé PDF</a></li>
 				<li><a href="mailto:ayushmath07@gmail.com">ayushmath07@gmail.com</a></li>
 				<li><a href="tel:+917020951733">+91 70209 51733</a></li>
 				<li><a href="https://github.com/ayushmath07">GitHub</a></li>
@@ -55,7 +57,7 @@
 				<span class="chips__lead">Start with</span>
 				<button class="chip" type="button" data-q="faiss vector search">faiss vector search</button>
 				<button class="chip" type="button" data-q="how do you secure an API">how do you secure an API</button>
-				<button class="chip" type="button" data-q="threads and sockets">threads and sockets</button>
+				<button class="chip" type="button" data-q="last seat booking">last seat booking</button>
 				<button class="chip" type="button" data-q="what did the internship ship">what did the internship ship</button>
 			</div>
 			<div class="ranking">
@@ -91,8 +93,7 @@
 						<h3 class="entry__title">Software Engineering Intern, Landmine Soft</h3>
 						<p class="entry__when">January to February 2026</p>
 					</div>
-					<p class="passage stack" id="p-exp-stack" data-passage data-title="Internship stack">Java, Spring Boot, PostgreSQL, JWT, REST APIs and Swagger. <a class="inline-link" href="https://github.com/ayushmath07">Live API docs</a></p>
-					<!-- Replace the Live API docs href above with your Render Swagger URL. -->
+					<p class="passage stack" id="p-exp-stack" data-passage data-title="Internship stack">Java, Spring Boot, PostgreSQL, JWT, REST APIs and Swagger. <a class="inline-link" href="/portfolio/#about">About my internship</a></p>
 					<ul class="points">
 						<li class="passage" id="p-exp-1" data-passage data-title="College Management Portal backend">Built the College Management Portal backend in Spring Boot over 11+ PostgreSQL entities, shipping 25+ REST endpoints.</li>
 						<li class="passage" id="p-exp-2" data-passage data-title="Authentication and access control">Secured the system with JWT authentication, BCrypt password hashing and role-based access control across three permission tiers.</li>
@@ -106,18 +107,31 @@
 				<h2 class="block__head">Projects</h2>
 
 				<article class="entry">
+					<div class="entry__top"><h3 class="entry__title">Boxoffice</h3></div>
+					<p class="passage" id="p-boxoffice" data-passage data-title="Last-seat booking">I designed the booking rules and worked on the FastAPI backend with Codex. When two buyers try to reserve the last seat, a SQLite transaction keeps the seat count and receipt together. <a class="inline-link" href="/portfolio/#boxoffice">Replay the booking test</a></p>
+				</article>
+
+				<article class="entry">
+					<div class="entry__top"><h3 class="entry__title">Hidden Economic Connections</h3></div>
+					<p class="passage" id="p-networks" data-passage data-title="Financial network research">I wrote the synthetic network generator for our final-year research project and tested price-based rankings against disclosed customer relationships. <a class="inline-link" href="/portfolio/#networks">Follow a simulated shock</a></p>
+				</article>
+
+				<article class="entry">
+					<div class="entry__top"><h3 class="entry__title">AeroGlyph</h3></div>
+					<p class="passage" id="p-aeroglyph" data-passage data-title="Creative coding">A JavaScript Canvas simulation moves 50 points between six formations using geometric curves and interpolation. <a class="inline-link" href="/portfolio/#aeroglyph">Try four shapes</a></p>
+				</article>
+
+				<article class="entry">
 					<div class="entry__top">
 						<h3 class="entry__title">Semantic Document Retrieval API</h3>
 						<p class="entry__when">April to June 2026</p>
 					</div>
-					<p class="passage stack" id="p-sem-stack" data-passage data-title="Retrieval API stack">Python, FastAPI, FAISS, HuggingFace Transformers and Docker. <a class="inline-link" href="https://github.com/ayushmath07">Code on GitHub</a></p>
-					<!-- Replace the href above with the repo URL, and add a demo link like:
-					     <a class="inline-link" href="https://huggingface.co/spaces/your-name/your-space">Live demo</a> -->
+					<p class="passage stack" id="p-sem-stack" data-passage data-title="Retrieval API stack">Python, FastAPI, FAISS, BM25, Hugging Face Transformers and Docker. <a class="inline-link" href="https://github.com/ayushmath07/Semantic-Document-Retrieval-API">Code on GitHub</a></p>
 					<ul class="points">
 						<li class="passage" id="p-sem-1" data-passage data-title="Natural-language PDF search">Built a PDF search API in FastAPI that resolves natural-language queries through semantic vector similarity.</li>
 						<li class="passage" id="p-sem-2" data-passage data-title="Chunking and embeddings">Chunked uploaded text and generated vector representations with pre-trained HuggingFace sentence transformers.</li>
 						<li class="passage" id="p-sem-3" data-passage data-title="FAISS index">Indexed embeddings in FAISS for low-latency similarity search, returning the top ranked passages for each query.</li>
-						<li class="passage" id="p-sem-4" data-passage data-title="Containerised deployment">Containerised the application with Docker and deployed it on HuggingFace Spaces for reproducible cloud hosting.</li>
+						<li class="passage" id="p-sem-4" data-passage data-title="Retrieval benchmark">Benchmarked seven retrieval methods on 300 SciFact claims and 5,183 abstracts. <a class="inline-link" href="/portfolio/#retrieval">Compare accuracy and latency</a></li>
 					</ul>
 				</article>
 
@@ -126,7 +140,7 @@
 						<h3 class="entry__title">Automated Job Search and Matching System</h3>
 						<p class="entry__when">October to December 2025</p>
 					</div>
-					<p class="passage stack" id="p-job-stack" data-passage data-title="Job matching stack">Python, BeautifulSoup, TF-IDF, scikit-learn and NLP. <a class="inline-link" href="https://github.com/ayushmath07">Code on GitHub</a></p>
+					<p class="passage stack" id="p-job-stack" data-passage data-title="Job matching stack">Python, BeautifulSoup, TF-IDF, scikit-learn and NLP. <a class="inline-link" href="https://github.com/ayushmath07/searching-jobs">Code on GitHub</a></p>
 					<ul class="points">
 						<li class="passage" id="p-job-1" data-passage data-title="Scraping pipeline">Developed a web scraping pipeline that collects job postings from public portals including LinkedIn and TimesJobs.</li>
 						<li class="passage" id="p-job-2" data-passage data-title="Corpus cleaning">Cleaned and deduplicated listings to build a normalised candidate corpus before matching.</li>
@@ -139,10 +153,10 @@
 						<h3 class="entry__title">Distributed Task Scheduling System</h3>
 						<p class="entry__when">May to July 2025</p>
 					</div>
-					<p class="passage stack" id="p-sch-stack" data-passage data-title="Scheduler stack">Python, TCP sockets and multi-threading. <a class="inline-link" href="https://github.com/ayushmath07">Code on GitHub</a></p>
+					<p class="passage stack" id="p-sch-stack" data-passage data-title="Scheduler stack">Python, TCP sockets and multi-threading. <a class="inline-link" href="https://github.com/ayushmath07/Work-distributor">Code on GitHub</a></p>
 					<ul class="points">
 						<li class="passage" id="p-sch-1" data-passage data-title="Client-server scheduler">Implemented a multi-threaded client-server scheduler over raw TCP sockets to coordinate distributed compute tasks.</li>
-						<li class="passage" id="p-sch-2" data-passage data-title="Worker pools">Dispatched workloads through dynamic thread worker pools with round-robin scheduling for balanced CPU utilisation.</li>
+						<li class="passage" id="p-sch-2" data-passage data-title="Worker scheduling">Alternated arithmetic tasks between the local machine and a connected worker over a TCP socket.</li>
 					</ul>
 				</article>
 			</section>
